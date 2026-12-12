@@ -1,0 +1,4 @@
+- I learned (actually already knew) about creating a GitHub repository;
+- I learned (knew) how to commit changes;
+- I learned (knew) how to push changes to GitHub;
+- I will now make a pull request.
